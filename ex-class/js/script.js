@@ -1,4 +1,4 @@
-let arrayNumbers = [-1, 4, -5, 16, 49, 35, 47, 50]; 
+const arrayNumbers = [-1, 4, -5, 16, 49, 35, 47, 50]; 
 
 //1
 const MaxNumber = (array) =>{
