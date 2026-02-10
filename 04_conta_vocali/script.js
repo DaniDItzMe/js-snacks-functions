@@ -26,7 +26,7 @@ const VocalsInWord = (str) =>{
 }
 
 // Invoca la funzione qui e stampa il risultato in console
-console.log(VocalsInWord(word));
+console.log(VocalsInWord(word.toLowerCase()));
 
 
 
